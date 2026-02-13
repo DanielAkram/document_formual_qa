@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Logs / outputs
+*.log
+*.jsonl
+*.csv
+outputs/
+runs/
+cache/
+
+# OS
+.DS_Store
+
+# Large data / generated artifacts (do NOT commit)
+documents/
+json/
+code/
+待选方案/
